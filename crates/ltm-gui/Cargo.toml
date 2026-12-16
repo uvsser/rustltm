@@ -1,0 +1,10 @@
+[package]
+name = "ltm-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ltm-core = { path = "../ltm-core" }
+eframe = { version = "=0.33.3", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
